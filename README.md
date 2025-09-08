@@ -1,50 +1,87 @@
-# Welcome to your Expo app 👋
+# 📱 App Delivery de Restaurantes
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Este projeto é um aplicativo de **delivery de restaurantes**, desenvolvido em **React Native** utilizando **Expo**.  
+Para simular o backend, utilizamos uma **Fake API** com o **json-server**.
 
-## Get started
+---
 
-1. Install dependencies
+## 🚀 Tecnologias
+- [React Native](https://reactnative.dev/)  
+- [Expo](https://expo.dev/)  
+- [json-server](https://github.com/typicode/json-server)
 
+---
+
+## ⚙️ Pré-requisitos
+Antes de começar, certifique-se de ter instalado:
+- [Node.js](https://nodejs.org/) (versão recomendada LTS)  
+- [Expo CLI](https://docs.expo.dev/get-started/installation/)  
+- [json-server](https://github.com/typicode/json-server)  
+
+---
+
+## ▶️ Rodando o projeto
+
+1. **Clone o repositório**
+   ```bash
+   git clone https://github.com/seu-usuario/seu-repositorio.git
+   cd seu-repositorio
+   ```
+
+2. **Instale as dependências**
    ```bash
    npm install
    ```
 
-2. Start the app
-
+3. **Inicie o app com Expo**
    ```bash
    npx expo start
    ```
 
-In the output, you'll find options to open the app in a
+4. **Abra no celular**
+   - Baixe o app **Expo Go** (disponível na App Store e Google Play).  
+   - Escaneie o QR Code que aparece no terminal ou na página aberta pelo comando acima.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+---
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## 🌐 Fake API com json-server
 
-## Get a fresh project
+O app consome dados de uma Fake API configurada com **json-server**.  
+O arquivo `db.json` (na raiz do projeto) contém os dados simulados.
 
-When you're ready, run:
+### ▶️ Rodando a Fake API
 
-```bash
-npm run reset-project
-```
+1. **Instale o json-server (caso não tenha)**
+   ```bash
+   npm install -g json-server
+   ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+2. **Inicie a API**
+   ```bash
+   json-server --watch db.json --port 3001
+   ```
 
-## Learn more
+   > A API estará disponível em:  
+   > `http://localhost:3001`
 
-To learn more about developing your project with Expo, look at the following resources:
+3. **Endpoints disponíveis**  
+   Exemplo (dependendo da estrutura do `db.json`):  
+   - `http://localhost:3001/restaurants`  
+   - `http://localhost:3001/orders`
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+---
 
-## Join the community
+## 📖 Observações
+- Certifique-se de que o celular/Emulador e o servidor da Fake API estão na **mesma rede**.  
+- No código do app, ajuste a URL da API para o IP da sua máquina.  
+  Exemplo:
+  ```js
+  const API_URL = "http://192.168.0.10:3001";
+  ```
 
-Join our community of developers creating universal apps.
+---
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+## 🛠️ Funcionalidades
+- Listagem de restaurantes.  
+- Visualização de detalhes de restaurantes.  
+- Criação de pedidos simulados.  
