@@ -1,5 +1,7 @@
 # 📱 App Delivery de Restaurantes
 
+<img width="388" height="862" alt="image" src="https://github.com/user-attachments/assets/12f14a19-4ad9-44a4-b1c2-dda0c9b14840" />
+
 Este projeto é um aplicativo de **delivery de restaurantes**, desenvolvido em **React Native** utilizando **Expo**.  
 Para simular o backend, utilizamos uma **Fake API** com o **json-server**.
 
